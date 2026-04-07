@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv:*)",
+      "WebFetch(domain:docs.ncsa.illinois.edu)",
+      "Bash(python3:*)",
+      "Bash(ffprobe:*)",
+      "Bash(for:*)",
+      "Bash(done)",
+      "Bash(module avail:*)",
+      "Bash(module load:*)",
+      "Bash(accounts)",
+      "Bash(sacctmgr show:*)",
+      "Bash(squeue:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

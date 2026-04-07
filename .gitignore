@@ -1,0 +1,7 @@
+output/
+movies/
+.venv/
+__pycache__/
+*.pyc
+slurm-*.out
+slurm-*.err
