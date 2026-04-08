@@ -89,6 +89,8 @@ def process_movie(
             ll.update(mot)
             ll["frame_idx"] = frame_idx
             ll["timestamp_s"] = frame_idx / fps if fps > 0 else 0.0
+            ll["movie_name"] = movie_name
+            ll["position_in_movie"] = frame_idx / max(total_frames - 1, 1)
             chunk_cpu_features.append(ll)
             prev_frame = frame
             frame_idx += 1
